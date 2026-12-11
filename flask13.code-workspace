@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../workspace/flask13"
+		},
+		{
+			"name": "arduino_iot13",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
