@@ -234,7 +234,7 @@ void loop() {
  if (millis() - lastSensor >= SENSOR_INTERVAL) {
     lastSensor = millis();
     distanceCm = readDistance();
-    // Serial.print("Distance: ");
+    Serial.print("Distance: ");
     // Serial.print(distanceCm);
     // Serial.println(" cm");
   } 
